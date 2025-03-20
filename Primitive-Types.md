@@ -3,12 +3,12 @@
 ## String
 A string.
 ### Methods
- - len()
+ - len
 
 ## Regex
 An iterable. Defined with \`, the regex is a string that is expanded into an iterable. For example `\d` would translade into the iterable ["0", "1", "2", "3", "4", "5", "6", "7", "8", "9"].
 ### Methods
- - len()
+ - len
 
 ## Int
 A 64 bit integer.
@@ -20,6 +20,16 @@ A 64 bit floating point number.
 A boolean.
 
 ## Vector
+A collection of values of type T. Defined with [] and comma seperated values of the same type.
+
+### Methods
+ - len()
+ - push(element)
+ - pop_b() - Pop the last element (back)
+ - pop(index) - Pop the i:th element
 
 ## Any
+Indicates that any type can be used.
+
 ## None
+Mainly used to denote that a function won't return a value.
