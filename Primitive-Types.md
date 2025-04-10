@@ -20,16 +20,16 @@ A 64 bit floating point number.
 A boolean.
 
 ## Vector
-A collection of values of type T. Defined with [] and comma seperated values of the same type.
+A collection of values of type T. Defined with [] and comma separated values of the same type.
 
 ### Methods
  - len()
  - push(element)
- - pop_b() - Pop the last element (back)
+ - pop_back() - Pop the last element (back)
  - pop(index) - Pop the i:th element
 
 ## Any
-Indicates that any type can be used.
+Indicates that any type can be used. This is **NOT** equivalent with `T` in most languages.
 
 ## None
 Mainly used to denote that a function won't return a value.
