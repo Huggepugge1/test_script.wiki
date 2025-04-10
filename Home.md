@@ -4,6 +4,7 @@
 
 ## Documentation
 The documentation lies here, in this wiki now.  
+[[Starting Out]]  
 [[Primitive Types]]
 
 ## Tesclings
